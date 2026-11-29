@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Work is always an antidote to depression."
+> "All things come into being by conflict of opposites."
 >
-> — Eleanor Roosevelt
+> — Heraclitus
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-11-28_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-11-29_
 <!-- QUOTE:END -->
 
 ## How it works
