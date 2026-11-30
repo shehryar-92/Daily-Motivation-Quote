@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "All things come into being by conflict of opposites."
+> "Having lots of money while not having inner peace is like dying of thirst while bathing in the ocean."
 >
-> — Heraclitus
+> — Paramahansa Yogananda
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-11-29_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-11-30_
 <!-- QUOTE:END -->
 
 ## How it works
