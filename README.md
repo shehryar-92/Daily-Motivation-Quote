@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Any game becomes important when you know and love the players."
+> "Most people achieved their greatest success one step beyond what looked like their greatest failure."
 >
-> — W.P. Kinsella
+> — Brian Tracy
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-01_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-02_
 <!-- QUOTE:END -->
 
 ## How it works
