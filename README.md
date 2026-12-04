@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Most people achieved their greatest success one step beyond what looked like their greatest failure."
+> "Having lots of money while not having inner peace is like dying of thirst while bathing in the ocean."
 >
-> — Brian Tracy
+> — Paramahansa Yogananda
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-02_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-04_
 <!-- QUOTE:END -->
 
 ## How it works
