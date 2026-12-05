@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Having lots of money while not having inner peace is like dying of thirst while bathing in the ocean."
+> "You cannot find peace by avoiding life."
 >
-> — Paramahansa Yogananda
+> — Virginia Woolf
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-04_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-05_
 <!-- QUOTE:END -->
 
 ## How it works
