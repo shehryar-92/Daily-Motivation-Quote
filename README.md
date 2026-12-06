@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "You cannot find peace by avoiding life."
+> "It always seems impossible until it's done."
 >
-> — Virginia Woolf
+> — Nelson Mandela
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-05_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-06_
 <!-- QUOTE:END -->
 
 ## How it works
