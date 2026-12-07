@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "It always seems impossible until it's done."
+> "Greatness comes from living with purpose and passion."
 >
-> — Nelson Mandela
+> — Ralph Marston
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-06_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-07_
 <!-- QUOTE:END -->
 
 ## How it works
