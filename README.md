@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Greatness comes from living with purpose and passion."
+> "We're responsible for everything that happens to us."
 >
-> — Ralph Marston
+> — Yanni
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-07_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-08_
 <!-- QUOTE:END -->
 
 ## How it works
