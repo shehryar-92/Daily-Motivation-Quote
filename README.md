@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "We're responsible for everything that happens to us."
+> "Far more crucial than what we know or do not know is what we do not want to know."
 >
-> — Yanni
+> — Eric Hoffer
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-08_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-09_
 <!-- QUOTE:END -->
 
 ## How it works
