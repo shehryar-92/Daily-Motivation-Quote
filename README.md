@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Far more crucial than what we know or do not know is what we do not want to know."
+> "Only I can change my life. No one can do it for me."
 >
-> — Eric Hoffer
+> — Carol Burnett
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-09_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-10_
 <!-- QUOTE:END -->
 
 ## How it works
