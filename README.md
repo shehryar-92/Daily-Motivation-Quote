@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Only I can change my life. No one can do it for me."
+> "Don't concern yourself with the money. Be of service. Build. Work. Dream. Create."
 >
-> — Carol Burnett
+> — Earl Nightingale
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-10_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-11_
 <!-- QUOTE:END -->
 
 ## How it works
