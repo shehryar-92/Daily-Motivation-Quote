@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Don't concern yourself with the money. Be of service. Build. Work. Dream. Create."
+> "Great things happen to those who don't stop believing, trying, learning, and being grateful."
 >
-> — Earl Nightingale
+> — Roy T. Bennett
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-11_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-12_
 <!-- QUOTE:END -->
 
 ## How it works
