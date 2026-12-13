@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Great things happen to those who don't stop believing, trying, learning, and being grateful."
+> "The goal is not to be perfect by the end, the goal is to be better today."
 >
-> — Roy T. Bennett
+> — Simon Sinek
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-12_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-13_
 <!-- QUOTE:END -->
 
 ## How it works
