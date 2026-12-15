@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Success is nothing more than a few simple disciplines practiced every day."
+> "Expectations ruin relationships."
 >
-> — Jim Rohn
+> — Neale Donald Walsch
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-14_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-15_
 <!-- QUOTE:END -->
 
 ## How it works
