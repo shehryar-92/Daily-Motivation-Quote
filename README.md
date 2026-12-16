@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Expectations ruin relationships."
+> "Determine never to be idle. No person will have occasion to complain of the want of time who never loses any."
 >
-> — Neale Donald Walsch
+> — Thomas Jefferson
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-15_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-16_
 <!-- QUOTE:END -->
 
 ## How it works
