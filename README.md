@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Determine never to be idle. No person will have occasion to complain of the want of time who never loses any."
+> "We tend to live up to our expectations."
 >
-> — Thomas Jefferson
+> — Earl Nightingale
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-16_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-17_
 <!-- QUOTE:END -->
 
 ## How it works
