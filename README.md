@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "We tend to live up to our expectations."
+> "Routine life is unbearable, and most people only think about how to escape into the world of fantasy and dreams."
 >
-> — Earl Nightingale
+> — Robert Greene
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-17_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-18_
 <!-- QUOTE:END -->
 
 ## How it works
