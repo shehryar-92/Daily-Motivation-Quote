@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Routine life is unbearable, and most people only think about how to escape into the world of fantasy and dreams."
+> "Go and do the things you can't. That is how you get to do them."
 >
-> — Robert Greene
+> — Pablo Picasso
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-18_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-19_
 <!-- QUOTE:END -->
 
 ## How it works
