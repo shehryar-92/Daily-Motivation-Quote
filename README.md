@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Go and do the things you can't. That is how you get to do them."
+> "Open your mind before your mouth."
 >
-> — Pablo Picasso
+> — Aristophanes
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-19_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-20_
 <!-- QUOTE:END -->
 
 ## How it works
