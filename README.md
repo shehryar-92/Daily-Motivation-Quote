@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Open your mind before your mouth."
+> "It is not titles that honour men, but men that honour titles."
 >
-> — Aristophanes
+> — Niccolo Machiavelli
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-20_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-21_
 <!-- QUOTE:END -->
 
 ## How it works
