@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "It is not titles that honour men, but men that honour titles."
+> "Do not ignore the passion that burns in you. Spend time to discover your gift."
 >
-> — Niccolo Machiavelli
+> — Steve Harvey
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-21_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-22_
 <!-- QUOTE:END -->
 
 ## How it works
