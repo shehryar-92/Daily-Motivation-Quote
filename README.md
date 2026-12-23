@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Do not ignore the passion that burns in you. Spend time to discover your gift."
+> "The greatest value of a picture is when it forces us to notice what we never expected to see."
 >
-> — Steve Harvey
+> — John Tukey
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-22_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-23_
 <!-- QUOTE:END -->
 
 ## How it works
