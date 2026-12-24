@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "The greatest value of a picture is when it forces us to notice what we never expected to see."
+> "Keep your friends close, and your enemies closer."
 >
-> — John Tukey
+> — Sun Tzu
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-23_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-24_
 <!-- QUOTE:END -->
 
 ## How it works
