@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Keep your friends close, and your enemies closer."
+> "Believe you can and you're halfway there."
 >
-> — Sun Tzu
+> — Theodore Roosevelt
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-24_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-25_
 <!-- QUOTE:END -->
 
 ## How it works
