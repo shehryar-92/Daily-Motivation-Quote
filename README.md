@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Believe you can and you're halfway there."
+> "The four P's to success are pressure, persistence, perseverance, and prayer."
 >
-> — Theodore Roosevelt
+> — Steve Harvey
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-25_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-26_
 <!-- QUOTE:END -->
 
 ## How it works
