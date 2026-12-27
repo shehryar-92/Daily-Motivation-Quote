@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "The four P's to success are pressure, persistence, perseverance, and prayer."
+> "The world would go on even without you. Don't take yourself so seriously."
 >
-> — Steve Harvey
+> — Norman Vincent Peale
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-26_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-27_
 <!-- QUOTE:END -->
 
 ## How it works
