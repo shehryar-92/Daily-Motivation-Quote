@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "The world would go on even without you. Don't take yourself so seriously."
+> "Being entirely honest with oneself is a good exercise."
 >
-> — Norman Vincent Peale
+> — Sigmund Freud
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-27_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-28_
 <!-- QUOTE:END -->
 
 ## How it works
