@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Being entirely honest with oneself is a good exercise."
+> "Everything will be ok in the end. If it's not ok, it's not the end."
 >
-> — Sigmund Freud
+> — John Lennon
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-28_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-29_
 <!-- QUOTE:END -->
 
 ## How it works
