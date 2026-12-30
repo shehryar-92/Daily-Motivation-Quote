@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "Everything will be ok in the end. If it's not ok, it's not the end."
+> "The day is for honest men, the night for thieves."
 >
-> — John Lennon
+> — Euripides
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-29_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-30_
 <!-- QUOTE:END -->
 
 ## How it works
