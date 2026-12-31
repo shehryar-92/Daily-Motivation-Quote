@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "The day is for honest men, the night for thieves."
+> "What you get by achieving your goals is not as important as what you become by achieving your goals."
 >
-> — Euripides
+> — Henry David Thoreau
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-30_
+_Updated daily at 07:00 AM PKT · last refreshed 2026-12-31_
 <!-- QUOTE:END -->
 
 ## How it works
