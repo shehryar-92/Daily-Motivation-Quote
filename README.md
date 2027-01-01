@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "What you get by achieving your goals is not as important as what you become by achieving your goals."
+> "The secret of change is to focus all your energy not on fighting the old, but on building the new."
 >
-> — Henry David Thoreau
+> — Colin R. Davis
 
-_Updated daily at 07:00 AM PKT · last refreshed 2026-12-31_
+_Updated daily at 07:00 AM PKT · last refreshed 2027-01-01_
 <!-- QUOTE:END -->
 
 ## How it works
