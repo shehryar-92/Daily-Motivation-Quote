@@ -6,11 +6,11 @@ every morning and displays it right here.
 ## Today's Quote
 
 <!-- QUOTE:START -->
-> "The secret of change is to focus all your energy not on fighting the old, but on building the new."
+> "Turn the pain into power."
 >
-> — Colin R. Davis
+> — Unknown
 
-_Updated daily at 07:00 AM PKT · last refreshed 2027-01-01_
+_Updated daily at 07:00 AM PKT · last refreshed 2027-01-02_
 <!-- QUOTE:END -->
 
 ## How it works
